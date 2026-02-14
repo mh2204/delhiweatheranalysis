@@ -1,0 +1,6 @@
+__pycache__/
+*.pkl
+models/
+.ipynb_checkpoints/
+delhi_air_quality.csv
+.env
